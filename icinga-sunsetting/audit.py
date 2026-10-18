@@ -153,7 +153,7 @@ it will be created and updated by querying PuppetDB on localhost.
     default=False,
     help="Force a query to PuppetDB on localhost to update the input file in place.",
 )
-@click.option("--debug", is_flag=True, default=False, help="Print verbose debug ouput")
+@click.option("--debug", is_flag=True, default=False, help="Print verbose debug output")
 def main(input_file, resource_list_update, debug):
     """Query PuppetDB on localhost to produce a list of all Icinga checks defined in Puppet.
     The list will be deduplicated based on where the checks are physically declared,
